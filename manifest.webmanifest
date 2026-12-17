@@ -1,8 +1,8 @@
 {
   "id": "./",
-  "name": "I-BATT v1.5",
+  "name": "I-BATT v1.7",
   "short_name": "I-BATT",
-  "description": "I-BATT v1.5 aircraft maintenance terminology learning",
+  "description": "I-BATT v1.7 aircraft maintenance terminology learning",
   "start_url": "./index.html",
   "scope": "./",
   "display": "standalone",

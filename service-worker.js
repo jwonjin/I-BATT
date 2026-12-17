@@ -1,5 +1,5 @@
-const CACHE_NAME = 'ibatt-v1-5-pwa-e3003bacf461';
-const PREFIX = 'ibatt-v1-5-pwa-';
+const CACHE_NAME = 'ibatt-v1-6-pwa-f20829634e39';
+const PREFIX = 'ibatt-v1-6-pwa-';
 const ASSETS = ['./index.html', './manifest.webmanifest', './icon-192.png', './icon-512.png', './apple-touch-icon.png'];
 self.addEventListener('install', event => {
   event.waitUntil(caches.open(CACHE_NAME).then(cache => cache.addAll(ASSETS)).then(() => self.skipWaiting()));
